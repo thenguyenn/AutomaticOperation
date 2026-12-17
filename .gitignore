@@ -5,6 +5,7 @@ __pycache__/
 # Rust / Cargo
 /src-tauri/target/
 /target/
+/release-artifacts/
 **/*.rs.bk
 
 # Node / Frontend
